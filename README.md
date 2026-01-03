@@ -1,4 +1,4 @@
-# Sample Project
+# Sample Project (trial)
 
 This is a small project for practicing Git workflows.
 
