@@ -6,3 +6,9 @@ This is a small project for practicing Git workflows.
 - Greeting function
 - Basic math utilities
 - Command-line friendly Python scripts
+
+# Usage
+Run the main application with:
+```bash
+python src/app.py
+```
